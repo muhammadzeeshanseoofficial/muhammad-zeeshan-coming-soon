@@ -1093,6 +1093,136 @@
       "permanent": true
     },
     {
+      "source": "/seo-consultant-uk-birmingham",
+      "destination": "/seo-consultant-uk/birmingham",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-birmingham.html",
+      "destination": "/seo-consultant-uk/birmingham",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-brighton",
+      "destination": "/seo-consultant-uk/brighton",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-brighton.html",
+      "destination": "/seo-consultant-uk/brighton",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-bristol",
+      "destination": "/seo-consultant-uk/bristol",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-bristol.html",
+      "destination": "/seo-consultant-uk/bristol",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-cardiff",
+      "destination": "/seo-consultant-uk/cardiff",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-cardiff.html",
+      "destination": "/seo-consultant-uk/cardiff",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-edinburgh",
+      "destination": "/seo-consultant-uk/edinburgh",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-edinburgh.html",
+      "destination": "/seo-consultant-uk/edinburgh",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-glasgow",
+      "destination": "/seo-consultant-uk/glasgow",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-glasgow.html",
+      "destination": "/seo-consultant-uk/glasgow",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-leeds",
+      "destination": "/seo-consultant-uk/leeds",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-leeds.html",
+      "destination": "/seo-consultant-uk/leeds",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-leicester",
+      "destination": "/seo-consultant-uk/leicester",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-leicester.html",
+      "destination": "/seo-consultant-uk/leicester",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-liverpool",
+      "destination": "/seo-consultant-uk/liverpool",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-liverpool.html",
+      "destination": "/seo-consultant-uk/liverpool",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-london",
+      "destination": "/seo-consultant-uk/london",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-london.html",
+      "destination": "/seo-consultant-uk/london",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-manchester",
+      "destination": "/seo-consultant-uk/manchester",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-manchester.html",
+      "destination": "/seo-consultant-uk/manchester",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-nottingham",
+      "destination": "/seo-consultant-uk/nottingham",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-nottingham.html",
+      "destination": "/seo-consultant-uk/nottingham",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-sheffield",
+      "destination": "/seo-consultant-uk/sheffield",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-uk-sheffield.html",
+      "destination": "/seo-consultant-uk/sheffield",
+      "permanent": true
+    },
+    {
       "source": "/small-business-seo-services",
       "destination": "/services/small-business-seo",
       "permanent": true
